@@ -7,14 +7,10 @@ export default function Home() {
       <SiteHeader />
       <section className="home-stage">
         <p className="kicker home-kicker">Floral design · Northern Virginia</p>
-        <div className="home-title" aria-label="Flowers, composed">
-          <span>FLO</span><span>WERS</span><i>composed</i>
+        <div className="home-title" aria-label="Setare Studio">
+          <span>S<b className="kern-et">E</b><b className="kern-ta">T</b></span><span>ARE</span><i>Studio</i>
         </div>
-        <figure className="home-image">
-          <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=1500&q=92" alt="Sculptural seasonal floral arrangement" />
-          <figcaption>Season-led / Gesture-filled / One of one</figcaption>
-        </figure>
-        <p className="home-intro">Expressive flowers for celebrations, gatherings, and the beautifully ordinary.</p>
+        <img className="home-logo" src="/setare-logo.png" alt="Setare Studio logo" />
         <Link className="orbit-link" href="/work"><span>Enter the studio</span><b>↗</b></Link>
         <span className="edition">Setare Studies · No. 01</span>
       </section>
